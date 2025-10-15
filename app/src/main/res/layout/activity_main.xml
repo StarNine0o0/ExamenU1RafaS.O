@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="16dp"
+    android:background="#000000">
+
+    <!-- Texto superior: ronda actual -->
+
+    <!-- Contenedor de los colores -->
+    <TextView
+        android:id="@+id/txtRonda"
+        android:padding="22dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="26dp"
+        android:text="Simón dice: Ronda 1"
+        android:textColor="#FFFFFF"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:columnCount="2"
+        android:rowCount="2"
+        android:alignmentMode="alignMargins"
+        android:useDefaultMargins="true">
+
+        <Button
+            android:id="@+id/btnRojo"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            android:backgroundTint="#FF0000"
+            android:contentDescription="color azul"
+            android:layout_margin="5dp"
+            android:stateListAnimator="@null"/>
+
+        <Button
+            android:id="@+id/btnVerde"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            android:backgroundTint="#00FF00"
+            android:contentDescription="color azul"
+            android:layout_margin="5dp"
+            android:stateListAnimator="@null"/>
+
+        <Button
+            android:id="@+id/btnAzul"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            android:backgroundTint="#0000FF"
+            android:contentDescription="color azul"
+            android:layout_margin="5dp"
+            android:stateListAnimator="@null"/>
+
+        <Button
+            android:id="@+id/btnAmarillo"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_rowWeight="1"
+            android:layout_columnWeight="1"
+            android:backgroundTint="#FFFF00"
+            android:contentDescription="color azul"
+            android:layout_margin="5dp"
+            android:stateListAnimator="@null"/>
+    </GridLayout>
+
+    <!-- Controles inferiores -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:layout_marginTop="20dp">
+
+        <Button
+            android:id="@+id/btnIniciar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Iniciar"
+            android:backgroundTint="#02ffc9"
+            android:layout_marginEnd="20dp"/>
+
+        <Button
+            android:id="@+id/btnRendirse"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#ff4e2c"
+            android:text="Rendirse"/>
+    </LinearLayout>
+
+</LinearLayout>
